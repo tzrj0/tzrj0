@@ -7,6 +7,13 @@
 </p>
 
 <p>
+  <a href="https://github.com/moluncn/mavo"><img align="left" width="70" height="70" src="./assets/mavo.png" alt="MaVo"></a>
+  <strong><a href="https://github.com/moluncn/mavo">MaVo</a></strong>　<sub>macOS · QDC507</sub><br>
+  蜂窝上网、收发短信和通话。<br>
+  <a href="https://github.com/moluncn/mavo/releases/latest">下载</a> · <a href="https://github.com/moluncn/mavo#安装">安装</a> · <a href="https://github.com/moluncn/mavo#常见问题">常见问题</a>
+</p>
+
+<p>
   <a href="https://github.com/tzrj0/ShouYiShou"><img align="left" width="70" height="70" src="./assets/shouyishou.png" alt="收一收"></a>
   <strong><a href="https://github.com/tzrj0/ShouYiShou">收一收</a></strong>　<sub>Swift · macOS 26</sub><br>
   收起菜单栏图标，悬停查看。<br>
