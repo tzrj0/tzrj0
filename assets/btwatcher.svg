@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="240" height="240" viewBox="0 0 240 240" fill="none">
+  <title>BT Watcher · 实时日志</title>
+  <defs>
+    <linearGradient id="tile" x1="60" y1="12" x2="171" y2="232" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#5BE9CC"/>
+      <stop offset=".42" stop-color="#17AD9E"/>
+      <stop offset="1" stop-color="#00615F"/>
+    </linearGradient>
+    <linearGradient id="edge" x1="100" y1="14" x2="100" y2="228" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#BDFFFF"/>
+      <stop offset=".33" stop-color="#4FE6CD"/>
+      <stop offset="1" stop-color="#005352"/>
+    </linearGradient>
+    <linearGradient id="pane" x1="120" y1="63" x2="120" y2="179" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#FFF"/>
+      <stop offset="1" stop-color="#DDF7FF"/>
+    </linearGradient>
+    <linearGradient id="stroke" x1="79" y1="86" x2="152" y2="145" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#11BCA0"/>
+      <stop offset="1" stop-color="#046475"/>
+    </linearGradient>
+    <filter id="shadow" x="-35%" y="-35%" width="170%" height="190%">
+      <feDropShadow dx="0" dy="7" stdDeviation="5" flood-color="#04252F" flood-opacity=".40"/>
+    </filter>
+  </defs>
+  <g filter="url(#shadow)">
+    <path d="M120 16C165 16 186 16 203 33S220 71 220 120 220 189 203 206 165 223 120 223 54 223 37 206 20 169 20 120 20 50 37 33 75 16 120 16Z" fill="url(#tile)" stroke="url(#edge)" stroke-width="2"/>
+  </g>
+  <g filter="url(#shadow)">
+    <rect x="49" y="65" width="142" height="110" rx="25" fill="url(#pane)"/>
+    <path d="M69 127H89L103 100 121 148 137 113 146 127H169" stroke="url(#stroke)" stroke-width="11" stroke-linejoin="round" stroke-linecap="round"/>
+    <circle cx="70" cy="84" r="4" fill="#33C5A4"/>
+    <circle cx="83" cy="84" r="4" fill="#82DCCA"/>
+    <circle cx="96" cy="84" r="4" fill="#C3EEE8"/>
+  </g>
+</svg>
