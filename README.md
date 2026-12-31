@@ -2,7 +2,7 @@
 <picture>
   <source media="(prefers-reduced-motion: reduce)" srcset="./assets/sunset.png">
   <source media="(prefers-color-scheme: dark)" srcset="./assets/moonlight.webp">
-  <img src="./assets/sunset.webp" width="100%" alt="tzrj0 的像素工作台。窗外是山、海湾和城市，桌上有电脑、咖啡和一只黑猫。">
+  <img src="./assets/sunset.webp" width="100%" alt="tzrj 的像素工作台。窗外是山、海湾和城市，桌上有电脑、咖啡和一只黑猫。">
 </picture>
 </p>
 
